@@ -3,6 +3,7 @@
 // Missing: resume, files, screenshots, certificates, article, booking,
 // GitHub, formEndpoint, analyticsToken. Only add public URLs or file paths.
 window.SITE = {
+  careerFocus: 'Seeking roles in accounting, finance and MIS reporting',
   glanceNotes: [
     "Sri Siddhartha Institute of Management Studies (SSIMS), 2025.",
     "Accounts & Back Office Executive at Sri Santosh Social Service Society, April to September 2026.",
@@ -35,7 +36,7 @@ window.SITE = {
     "name": "Shamanth G",
     "brand": "SG.",
     "headline": "Hi, I'm Shamanth G.",
-    "subheadline": "MBA Finance graduate with six months of experience in accounts and back-office operations.",
+    "subheadline": "I spent six months checking invoices, recording payments and preparing Excel reports for Sri Santosh Social Service Society.",
     "location": "Bengaluru, India",
     "degreeLine": "MBA Finance",
     "availability": "open",
@@ -436,13 +437,15 @@ window.SITE = {
           "Examine the trade-off between risk and return for salaried investors.",
           "Compare the roles of fixed income and equity in a portfolio."
         ],
-        "dataset": "MBA research survey",
+        "highlight": "Of 100 salaried people I surveyed, 32 said they rarely rebalanced their portfolios.",
+        "frequency": [["Quarterly",23],["Twice a year",22],["Annually",23],["Rarely",32]],
+        "dataset": "100 responses to the rebalancing frequency question (Table 4.11).",
         "strategy": "",
         "methodology": [
-          "Survey of 100 salaried respondents."
+          "I surveyed 100 salaried people in Tumkur using a structured questionnaire."
         ],
-        "analysis": [],
-        "findings": [],
+        "analysis": ["I compared the shares of respondents who chose each frequency. Together, quarterly and twice-yearly responses accounted for 45% of the sample."],
+        "findings": ["51% said they knew about rebalancing (Table 4.10).","57% agreed or strongly agreed that rebalancing was effective (Table 4.18).","These responses describe beliefs and habits. The survey did not measure actual investment returns."],
         "recommendations": [],
         "skills": [
           "Portfolio allocation",
@@ -453,7 +456,7 @@ window.SITE = {
         "video": "",
         "repository": "",
         "dashboard": "",
-        "executiveSummary": "An academic study of portfolio rebalancing and risk–return equilibrium.",
+        "executiveSummary": "I wanted to understand how often salaried investors adjust their investments and whether they trust rebalancing.",
         "tools": [
           "Research methodology"
         ]
